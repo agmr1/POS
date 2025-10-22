@@ -1,0 +1,24 @@
+===== Struk =====
+22:00:28
+- poros primer
+  2 x 50,000    Rp100,000
+- ikan
+  2 x 6,000    Rp12,000
+Total harga:Rp112,000
+Bayar:Rp100,000
+Kembalian:Rp-12,000
+===================
+
+
+===== Struk =====
+22:12:41
+- sasa
+  10 x 343    Rp3,430
+- ksadsa
+  2 x 353    Rp706
+Total harga:Rp4,136
+Bayar:Rp5,000
+Kembalian:Rp864
+===================
+
+
